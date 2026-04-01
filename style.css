@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background: black;
+    color: #00ff00;
+    font-family: monospace;
+}
+
+#matrix {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+#login {
+    text-align: center;
+    margin-top: 200px;
+}
+
+input, button {
+    margin: 5px;
+    padding: 10px;
+    background: black;
+    color: #00ff00;
+    border: 1px solid #00ff00;
+}
+
+#hud {
+    padding: 10px;
+}
+
+#map button {
+    margin: 5px;
+}
+
+#terminal {
+    height: 300px;
+    border: 1px solid #00ff00;
+    margin: 10px;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+#input {
+    width: 100%;
+}

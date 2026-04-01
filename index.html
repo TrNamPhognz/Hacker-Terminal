@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hacker Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<!-- LOGIN -->
+<div id="login">
+    <h2>SECURE ACCESS</h2>
+    <input id="user" placeholder="Username">
+    <input id="pass" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- GAME -->
+<div id="game" style="display:none">
+
+<div id="hud">
+    <span>Level: <span id="level">1</span></span>
+    <span>XP: <span id="xp">0</span></span>
+    <span>Target: <span id="target">None</span></span>
+</div>
+
+<div id="map">
+    <button onclick="selectTarget('Bank Server')">🏦 Bank</button>
+    <button onclick="selectTarget('Military Server')">🪖 Military</button>
+    <button onclick="selectTarget('Corp Server')">🏢 Corp</button>
+</div>
+
+<div id="terminal"></div>
+<input id="input" placeholder="Enter command...">
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
